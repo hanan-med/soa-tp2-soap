@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soap:Envelope
+    xmlns:soap="http://www.w3.org/2003/05/soap-envelope"
+    xmlns:tns="urn:universite:effectifs">
+
+    <soap:Header/>
+
+    <soap:Body>
+        <tns:effectif>
+            <filiere>L3-CHIMIE</filiere>
+            <annee>2026-2027</annee>
+        </tns:effectif>
+    </soap:Body>
+
+</soap:Envelope>
